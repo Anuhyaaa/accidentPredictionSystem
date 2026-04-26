@@ -1,0 +1,12 @@
+backend/
+backend/**
+*.py
+*.pyc
+__pycache__/
+venv/
+.env
+*.csv
+*.joblib
+paper/
+start_project.sh
+start_project.bat
